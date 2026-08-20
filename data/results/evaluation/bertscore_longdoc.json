@@ -1,0 +1,110 @@
+{
+  "model": "roberta-large",
+  "num_layers": 17,
+  "window": 510,
+  "idf": false,
+  "rescale_with_baseline": false,
+  "reference": "data/golden_samples/Golden_Sample.txt",
+  "results": [
+    {
+      "name": "Pipeline V1",
+      "file": "fluent_narrative_v1.txt",
+      "chars": 32366,
+      "precision": 0.935,
+      "recall": 0.8837,
+      "f1": 0.9086,
+      "cand_tokens": 7634,
+      "ref_tokens": 20207
+    },
+    {
+      "name": "Pipeline V2",
+      "file": "fluent_narrative_v2.txt",
+      "chars": 33251,
+      "precision": 0.931,
+      "recall": 0.8811,
+      "f1": 0.9053,
+      "cand_tokens": 7863,
+      "ref_tokens": 20207
+    },
+    {
+      "name": "Pipeline V3",
+      "file": "fluent_narrative_v3.txt",
+      "chars": 177246,
+      "precision": 0.9339,
+      "recall": 0.9398,
+      "f1": 0.9369,
+      "cand_tokens": 41976,
+      "ref_tokens": 20207
+    },
+    {
+      "name": "Pipeline V4",
+      "file": "fluent_narrative_v4.txt",
+      "chars": 135523,
+      "precision": 0.9357,
+      "recall": 0.9474,
+      "f1": 0.9415,
+      "cand_tokens": 31984,
+      "ref_tokens": 20207
+    },
+    {
+      "name": "Pipeline V5",
+      "file": "fluent_narrative_v5.txt",
+      "chars": 135908,
+      "precision": 0.9366,
+      "recall": 0.9512,
+      "f1": 0.9438,
+      "cand_tokens": 32092,
+      "ref_tokens": 20207
+    },
+    {
+      "name": "Pipeline V6",
+      "file": "fluent_narrative_v6.txt",
+      "chars": 131711,
+      "precision": 0.9326,
+      "recall": 0.9432,
+      "f1": 0.9379,
+      "cand_tokens": 31019,
+      "ref_tokens": 20207
+    },
+    {
+      "name": "ChatGPT_4o.txt",
+      "file": "ChatGPT_4o.txt",
+      "chars": 10056,
+      "precision": 0.907,
+      "recall": 0.8534,
+      "f1": 0.8794,
+      "cand_tokens": 2563,
+      "ref_tokens": 20207
+    },
+    {
+      "name": "ChatGPT_5.2_PRO.txt",
+      "file": "ChatGPT_5.2_PRO.txt",
+      "chars": 71929,
+      "precision": 0.9063,
+      "recall": 0.8962,
+      "f1": 0.9013,
+      "cand_tokens": 16167,
+      "ref_tokens": 20207
+    },
+    {
+      "name": "Copilot_GPT_5.2",
+      "file": "Copilot_GPT_5.2",
+      "chars": 64978,
+      "precision": 0.8609,
+      "recall": 0.8791,
+      "f1": 0.8699,
+      "cand_tokens": 15770,
+      "ref_tokens": 20207
+    },
+    {
+      "name": "Gemini_pro.txt",
+      "file": "Gemini_pro.txt",
+      "chars": 15661,
+      "precision": 0.9182,
+      "recall": 0.8626,
+      "f1": 0.8896,
+      "cand_tokens": 3704,
+      "ref_tokens": 20207
+    }
+  ]
+}

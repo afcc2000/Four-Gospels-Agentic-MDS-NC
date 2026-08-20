@@ -1,0 +1,324 @@
+{
+  "version": "v6",
+  "reference": {
+    "harmony": {
+      "title": "Chronology of the Four Gospels (Harmony of the Gospels)",
+      "author": "Rick Aschmann",
+      "url": "Aschmann.net/BibleChronology/ChronologyOfTheFourGospels.pdf",
+      "last_updated": "2021-11-16",
+      "file": "ChronologyOfTheFourGospels-changes from 2021-04-15.pdf"
+    },
+    "note": "somente referencias kind=plain contam como paralelo verdadeiro"
+  },
+  "coverage": {
+    "pericopes_in_harmony": 91,
+    "pericopes_in_corpus": 91
+  },
+  "pair_level": {
+    "truth_pairs": 76,
+    "system_pairs": 40,
+    "tp": 38,
+    "fp": 2,
+    "fn": 38,
+    "unknown": 0,
+    "precision": 0.95,
+    "recall": 0.5,
+    "f1": 0.6552
+  },
+  "pericope_level": {
+    "should_be_fused": 59,
+    "fused": 37,
+    "never_fused": 22,
+    "recall": 0.6271
+  },
+  "by_source": {
+    "mark": {
+      "tp": 19,
+      "fp": 1,
+      "fn": 12,
+      "precision": 0.95,
+      "recall": 0.6129,
+      "f1": 0.7451
+    },
+    "luke": {
+      "tp": 13,
+      "fp": 1,
+      "fn": 14,
+      "precision": 0.9286,
+      "recall": 0.4815,
+      "f1": 0.6341
+    },
+    "john": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 12,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5
+    }
+  },
+  "false_negatives": [
+    {
+      "matthew": "matthew-21-1-21-11",
+      "secondary": "luke-19-29-19-36",
+      "event": "Sunday† Jesus sends for the donkey’s colt",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-21-12-21-16",
+      "secondary": "mark-11-12-11-25",
+      "event": "Jesus clears the temple",
+      "also_in_new_event_buffer": false
+    },
+    {
+      "matthew": "matthew-21-23-21-46",
+      "secondary": "luke-20-1-20-8",
+      "event": "mornin g † The authority of Jesus questioned",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-21-23-21-46",
+      "secondary": "mark-11-27-11-33",
+      "event": "mornin g † The authority of Jesus questioned",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-21-23-21-46",
+      "secondary": "mark-12-1-12-12",
+      "event": "Parable of the tenants",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-22-15-22-22",
+      "secondary": "luke-20-20-20-26",
+      "event": "Question about taxes",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-22-34-22-46",
+      "secondary": "luke-20-27-20-44",
+      "event": "The greatest commandment",
+      "also_in_new_event_buffer": false
+    },
+    {
+      "matthew": "matthew-22-34-22-46",
+      "secondary": "mark-12-28-12-34",
+      "event": "The greatest commandment",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-22-34-22-46",
+      "secondary": "mark-12-35-12-44",
+      "event": "Whose son is the Christ ?",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-23-1-23-39",
+      "secondary": "luke-20-45-21-4",
+      "event": "Jesus condemns pride",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-24-1-25-46",
+      "secondary": "luke-21-5-21-38",
+      "event": "Teaching The temple will be destroyed",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-26-17-26-19",
+      "secondary": "luke-22-7-22-38",
+      "event": "Thursday Preparations for t he Lord’s Supper",
+      "also_in_new_event_buffer": false
+    },
+    {
+      "matthew": "matthew-26-20-26-25",
+      "secondary": "john-13-1-13-20",
+      "event": "Passover Jesus talks about his betrayer",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-26-20-26-25",
+      "secondary": "john-13-21-13-30",
+      "event": "Passover Jesus talks about his betrayer",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-26-26-26-29",
+      "secondary": "luke-22-7-22-38",
+      "event": "Institution of the Supper: the bread",
+      "also_in_new_event_buffer": false
+    },
+    {
+      "matthew": "matthew-26-3-26-5",
+      "secondary": "luke-22-1-22-6",
+      "event": "The plot against Jesus",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-26-3-26-5",
+      "secondary": "mark-14-1-14-2",
+      "event": "The plot against Jesus",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-26-30-26-35",
+      "secondary": "john-13-31-16-33",
+      "event": "They go out to the Mount of Olives",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-26-30-26-35",
+      "secondary": "luke-22-39-22-46",
+      "event": "They go out to the Mount of Olives",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-26-36-26-46",
+      "secondary": "john-18-1-18-14",
+      "event": "In They arrive at Gethsemane",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-26-57-26-68",
+      "secondary": "john-18-15-18-18",
+      "event": "Jewish Peter follows into the courtyard",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-26-57-26-68",
+      "secondary": "luke-22-54-22-62",
+      "event": "Trial To Annas’ and Caiaphas’ house",
+      "also_in_new_event_buffer": false
+    },
+    {
+      "matthew": "matthew-26-57-26-68",
+      "secondary": "luke-22-63-22-65",
+      "event": "The y beat and mock Jesus",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-26-69-26-75",
+      "secondary": "john-18-15-18-18",
+      "event": "Authorities Peter denies Jesus the first time",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-27-1-27-10",
+      "secondary": "john-18-28-19-18",
+      "event": "Trial before Before Pilate",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-27-1-27-10",
+      "secondary": "luke-22-66-22-71",
+      "event": "Friday † , The Sanhedrin condemns Jesus",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-27-1-27-10",
+      "secondary": "luke-23-1-23-25",
+      "event": "Trial before Before Pilate",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-27-1-27-10",
+      "secondary": "mark-15-1-15-5",
+      "event": "Friday † , The Sanhedrin condemns Jesus",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-27-11-27-30",
+      "secondary": "mark-15-1-15-5",
+      "event": "Pilate Pilate interrogates Jesus",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-27-11-27-30",
+      "secondary": "mark-15-16-15-20",
+      "event": "Crown of thorns",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-27-11-27-30",
+      "secondary": "mark-15-6-15-15",
+      "event": "Jesus or Barrabas",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-27-31-27-56",
+      "secondary": "john-18-28-19-18",
+      "event": "They lead him out to crucify him",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-27-31-27-56",
+      "secondary": "john-19-19-19-22",
+      "event": "The written notice above his head",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-27-31-27-56",
+      "secondary": "john-19-23-19-24",
+      "event": "they cast lots for his clothes",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-27-31-27-56",
+      "secondary": "john-19-25-19-30",
+      "event": "“I am thirsty”",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-27-31-27-56",
+      "secondary": "mark-15-16-15-20",
+      "event": "They lead him out to crucify him",
+      "also_in_new_event_buffer": true
+    },
+    {
+      "matthew": "matthew-27-31-27-56",
+      "secondary": "mark-15-40-15-47",
+      "event": "The women and his followers",
+      "also_in_new_event_buffer": false
+    },
+    {
+      "matthew": "matthew-28-1-28-10",
+      "secondary": "john-20-1-20-18",
+      "event": "The women go to the tomb",
+      "also_in_new_event_buffer": true
+    }
+  ],
+  "false_positives": [
+    {
+      "matthew": "matthew-28-11-28-15",
+      "secondary": "luke-24-1-24-12"
+    },
+    {
+      "matthew": "matthew-28-11-28-15",
+      "secondary": "mark-16-1-16-8"
+    }
+  ],
+  "never_fused_pericopes": [
+    "john-13-1-13-20",
+    "john-13-21-13-30",
+    "john-13-31-16-33",
+    "john-18-15-18-18",
+    "john-19-19-19-22",
+    "john-19-23-19-24",
+    "john-19-25-19-30",
+    "john-20-1-20-18",
+    "luke-19-29-19-36",
+    "luke-20-1-20-8",
+    "luke-20-20-20-26",
+    "luke-20-45-21-4",
+    "luke-21-5-21-38",
+    "luke-22-63-22-65",
+    "luke-22-66-22-71",
+    "mark-11-27-11-33",
+    "mark-12-1-12-12",
+    "mark-12-28-12-34",
+    "mark-14-1-14-2",
+    "mark-15-1-15-5",
+    "mark-15-16-15-20",
+    "mark-15-6-15-15"
+  ]
+}
