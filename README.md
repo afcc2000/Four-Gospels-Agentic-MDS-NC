@@ -556,7 +556,8 @@ Uma versão anterior do projeto trazia um desenho hexagonal completo (injeção 
 @inproceedings{cunha2026agentic,
   title     = {Agentic Multi-Document Summarization with Anchoring and
                Consolidation of Parallel Events: An Experiment with the Four Gospels},
-  author    = {Cunha, Andr{\'e} Felipe},
+  booktitle = {Anais do XX Workshop-Escola sobre Agentes, Ambientes e Aplicações},
+  author    = {Cunha, Andr{\'e} Felipe and Barbosa, Jacson Rodrigues},
   year      = {2026}
 }
 ```
