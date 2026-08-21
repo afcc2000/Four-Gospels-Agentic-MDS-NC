@@ -247,8 +247,6 @@ PAIRS TO EVALUATE:
 [JSON com os pares: index, event_a_title, event_a_end, event_b_title, event_b_start]
 ```
 
-> ⚠️ **Os artefatos v1–v6 foram gerados com a versão anterior deste prompt**, que não enumerava as quatro categorias. Reexecutar a pipeline pode produzir conectores diferentes dos publicados. A nota também está no *docstring* de `_build_prompt`.
-
 A montagem final (`_assemble_narrative`) intercala os textos originais de `final_timeline` com os conectores; da resposta do LLM usa-se apenas a string do conector. `_verify_integrity` confere por busca exata de substring que todo texto de evento está presente e na ordem correta, levantando `ValueError` caso contrário.
 
 **Dois formatos de saída**, montados por códigos distintos — atenção ao replicar:
