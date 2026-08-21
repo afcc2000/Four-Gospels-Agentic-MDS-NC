@@ -488,22 +488,6 @@ O perfil é **precisão alta, *recall* baixo**: quando o Agente 1 decide fundir,
 
 ---
 
-## Armadilhas de replicação
-
-1. ***Fallback* silencioso de *embeddings*.** Se `torch`/`transformers` não carregarem, ou se o download do `embeddinggemma-300m` falhar (é *gated*), `gemma_local_embedder.py` passa a usar `OpenAIEmbeddings(model="text-embedding-3-small")` **sem interromper a execução e sem registrar a troca em nenhum artefato**. São espaços vetoriais diferentes e as decisões de ancoragem mudam. Confirme no *stdout* a linha `Modelo e tokenizer carregados com sucesso.` antes de considerar a execução válida.
-
-2. **O `.env` do *embedder* não é o da raiz.** `gemma_local_embedder.py` procura `experiments/.env`. Na execução normal isso é inofensivo, porque `run_pipeline.py` chama `load_dotenv()` na raiz antes de importar o módulo. Mas rodando o *embedder* isoladamente você precisa de um `.env` em `experiments/` ou das variáveis no *shell*.
-
-3. **Variabilidade entre execuções.** Ainda que `temperature=0.0`, o GPT-4o não é determinístico e o alias `gpt-4o` aponta para *snapshots* que mudam. Os artefatos `v6` são a execução de referência; reexecuções produzem contagens e métricas diferentes. Para mais estabilidade, fixe um *snapshot* explícito (ex.: `gpt-4o-2024-08-06`) em `OpenAILLMProvider` (`run_pipeline.py:53`).
-
-4. **O prompt do Agente 4 mudou depois dos artefatos.** Ver a nota na seção do [Agente 4](#agente-4--fluência-e-coesão).
-
-5. **Dependências da avaliação.** `evaluate_everything_final.py` precisa de `scipy` e `rouge_score`; o BERTScore precisa de `torch`/`transformers`. Sem `torch`, `bertscore_longdoc` não importa e a coluna de BERTScore do relatório sai `N/A` — **não regenere o relatório sem essas dependências**, ou perde os valores publicados. `scripts/aschmann_harmony.py` precisa de `pypdf`.
-
-6. **Ambiente não fixado.** `requirements.txt` é um *freeze* completo, mas não há *lockfile* nem imagem. Instale-o num *venv* limpo antes de comparar números.
-
----
-
 ## Estrutura do repositório
 
 ```
@@ -543,36 +527,6 @@ O perfil é **precisão alta, *recall* baixo**: quando o Agente 1 decide fundir,
     ├── final_evaluation_report.md    # Saída de evaluate_everything_final.py
     └── fusion_agreement_report.md    # Saída de fusion_agreement.py
 ```
-
-Uma versão anterior do projeto trazia um desenho hexagonal completo (injeção de dependência, repositórios, casos de uso, agente revisor, adaptador Gemini). Como nada disso é acionado pela execução do artigo, foi removido do artefato publicado; permanece no histórico do Git.
-
----
-
-## Citação
-
-```bibtex
-@inproceedings{cunha2026agentic,
-  title     = {Agentic Multi-Document Summarization with Anchoring and
-               Consolidation of Parallel Events: An Experiment with the Four Gospels},
-  booktitle = {Anais do XX Workshop-Escola sobre Agentes, Ambientes e Aplicações},
-  author    = {Cunha, Andr{\'e} Felipe and Sena, Carlos and Barbosa, Jacson Rodrigues},
-  year      = {2026}
-}
-```
-
-Trabalho relacionado do mesmo autor:
-
-```bibtex
-@inproceedings{cunha2025semana,
-  title     = {Semana da Paix{\~a}o Unificada: PLN e ancoragem temporal na
-               harmoniza{\c c}{\~a}o dos evangelhos},
-  author    = {Cunha, Andr{\'e} Felipe},
-  booktitle = {Anais do IV Congresso Brasileiro de Humanismo Solid{\'a}rio na Ci{\^e}ncia},
-  year      = {2025}
-}
-```
-
-**Autor:** André Felipe Cunha — concepção, implementação e avaliação.
 
 ---
 
